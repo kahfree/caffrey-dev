@@ -20,7 +20,6 @@ const contactLinks = [
   { label: "LinkedIn", href: "https://linkedin.com/in/ethan-caffrey-0b2976136", ...external },
   { label: "ethancaff@gmail.com", href: "mailto:ethancaff@gmail.com" },
   { label: "Resume (PDF)", href: "/ethan-caffrey-resume.pdf" },
-  { label: "Resume (DOCX)", href: "/ethan-caffrey-resume.docx" },
 ];
 
 const jobs = [
@@ -30,13 +29,13 @@ const jobs = [
     start: { iso: "2025-02", label: "Feb 2025" },
     end: null,
     bullets: [
-      "Built three services from scratch and took them to production, including a content-readiness service (Node.js/TypeScript, gRPC, PostgreSQL, Kafka) that scores every asset and product against readiness checks",
-      "Load tested its Kafka consumers and bulk-recompute pipeline in CI to find throughput limits (~33 msg/s, bound by a 65 ms upstream call), and added New Relic alerts tuned against 30 days of real data",
-      "Delivered readiness filtering across 7 repos, from the service's projection outbox through the Java search and GraphQL layers to the React screens",
-      "Launched a gRPC tenant service in 5 regions with Terraform and blue/green ECS deploys",
-      "Led delivery of a masonry gallery view and the migration to TanStack Router, which unblocked scroll restoration, a long-requested customer feature",
-      "Refined the team's spec-driven AI workflow and presented it to the engineering department",
-      "Cut CI/CD time ~25% by removing flaky Cypress tests",
+      "Built two backend services from scratch and core parts of a third in Node.js, TypeScript, gRPC and Postgres, and took them to production. The third computes content readiness for every asset and product on the platform.",
+      "Refined the team's spec-driven AI workflow, and presented the approach to the engineering department. Splitting planning and execution across models used about 87% fewer credits and finished about 24% faster on one feature.",
+      "Load tested the readiness service's Kafka consumers and bulk recompute, found their throughput limits, and set CI gates from 11 runs to catch performance regressions.",
+      "Set up blue/green deployments across five production AWS regions with Terraform and Octopus Deploy, and fixed the shared service template so new services support blue/green from the start.",
+      "Owned the new masonry gallery view from proof of concept to production, including managing the epic and running a bug bash. Led a migration to TanStack Router that unblocked scroll restoration, a long-requested customer feature.",
+      "Co-developed the Collections feature, used daily by 75%+ of customers, across the React UI, the GraphQL layer, and Java and Spring Boot endpoints, with batch DynamoDB writes and OpenSearch index updates.",
+      "Implemented service-to-service JWT authentication for an internal API while keeping existing user tokens working.",
     ],
   },
   {
@@ -66,7 +65,7 @@ export default function Home() {
             I work on Canto&apos;s digital asset management platform. I used to lean frontend, and these days I lean
             more backend.
           </p>
-          <p>I care most about performance and optimisation, especially in Postgres databases.</p>
+          <p>I&apos;m most interested in performance and load testing, and in getting more out of Postgres.</p>
           <p>Stack: TypeScript, React, Node.js, Java, Spring Boot, Postgres, Kafka, AWS, Terraform.</p>
           <p>Feel free to reach out about backend or full-stack work.</p>
         </div>
