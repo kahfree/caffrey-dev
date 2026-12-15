@@ -1,0 +1,34 @@
+# Ethan Caffrey
+
+> Full-stack software engineer with 3+ years of experience, focused on backend and platform work. Software Engineer II at Canto. Based in Ireland.
+
+At Canto, Ethan builds Node.js/TypeScript gRPC services on AWS and works on the React frontend. At Ericsson, Ethan hardened Kubernetes/Helm deployments across ~115 services. Ethan's main interests are API and data design, reliability, and spec-driven development with AI coding tools. Current side project: a SaaS built with spec-driven AI workflows.
+
+## Experience
+
+### Canto, Software Engineer II (Feb 2025 to present)
+
+- Built core parts of a service that scores assets and products for the new Canto Asset Library (Node.js/TypeScript, gRPC, PostgreSQL, Kafka), then added filtering by score across 7 repos
+- Launched a new gRPC tenant service in 5 regions, with Terraform infrastructure and blue/green ECS deploys
+- Co-developed asset collection, which 75%+ of customers use daily, and led the move to TanStack Router
+- Cut CI/CD time ~25% by auditing the e2e suite and removing flaky Cypress tests
+
+### Ericsson, Software Engineer (Jul 2023 to Jan 2025)
+
+- Hardened container security across ~115 services (Docker/Kubernetes/Helm) for internal compliance
+- Built a full-stack internal tool that shows Git repository metrics, so teams could track codebase health
+- Automated Helm chart generation, cutting test turnaround from ~2 days to ~3 hours
+
+## Projects
+
+- [Liked Song Memories](https://github.com/kahfree/liked-song-memories): On-this-day memories for Spotify liked songs, with album art rendered in a terminal UI. C, Spotify API, OAuth2.0, TUI.
+- [Planning Poker](https://github.com/bober-mateusz/Planning-Poker): A lightweight point estimation tool for agile workflows with multiple rooms, link sharing, and realtime user updates. React, WebSockets, Spring Boot, MUI.
+
+## Links
+
+- [Website](https://caffrey.dev)
+- [GitHub](https://github.com/kahfree)
+- [LinkedIn](https://linkedin.com/in/ethan-caffrey-0b2976136)
+- [Email](mailto:ethancaff@gmail.com)
+- [Resume (PDF)](https://caffrey.dev/ethan-caffrey-resume.pdf)
+- [Resume (DOCX)](https://caffrey.dev/ethan-caffrey-resume.docx)
