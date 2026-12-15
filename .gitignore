@@ -3,6 +3,5 @@ node_modules
 out
 .superpowers
 .claude
-# Playwright
-test-results
-playwright-report
+# Superpowers specs and plans
+docs/superpowers
