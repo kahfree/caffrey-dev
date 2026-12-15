@@ -10,7 +10,7 @@ export default function OgImage() {
     (
       <div
         style={{
-          background: "#1e1e2e",
+          background: "#fbfaf7",
           width: "100%",
           height: "100%",
           display: "flex",
@@ -20,13 +20,13 @@ export default function OgImage() {
           padding: "80px",
         }}
       >
-        <div style={{ color: "#f4f4f5", fontSize: 80, fontWeight: 600, lineHeight: 1.1 }}>
+        <div style={{ color: "#1c1917", fontSize: 80, fontWeight: 600, lineHeight: 1.1 }}>
           Ethan Caffrey
         </div>
-        <div style={{ color: "#89b4fa", fontSize: 36, marginTop: 24 }}>
-          Fullstack Engineer
+        <div style={{ color: "#78716c", fontSize: 36, marginTop: 24 }}>
+          Software Engineer
         </div>
-        <div style={{ color: "#6c7086", fontSize: 24, marginTop: 16 }}>
+        <div style={{ color: "#736c67", fontSize: 24, marginTop: 16 }}>
           caffrey.dev
         </div>
       </div>
