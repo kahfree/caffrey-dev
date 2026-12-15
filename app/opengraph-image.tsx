@@ -24,7 +24,7 @@ export default function OgImage() {
           Ethan Caffrey
         </div>
         <div style={{ color: "#78716c", fontSize: 36, marginTop: 24 }}>
-          Software Engineer
+          Full-stack Engineer
         </div>
         <div style={{ color: "#736c67", fontSize: 24, marginTop: 16 }}>
           caffrey.dev

@@ -30,10 +30,13 @@ const jobs = [
     start: { iso: "2025-02", label: "Feb 2025" },
     end: null,
     bullets: [
-      "Built core parts of a service that scores assets and products for the new Canto Asset Library (Node.js/TypeScript, gRPC, PostgreSQL, Kafka), then added filtering by score across 7 repos",
-      "Launched a new gRPC tenant service in 5 regions, with Terraform infrastructure and blue/green ECS deploys",
-      "Co-developed asset collection, which 75%+ of customers use daily, and led the move to TanStack Router",
-      "Cut CI/CD time ~25% by auditing the e2e suite and removing flaky Cypress tests",
+      "Built three services from scratch and took them to production, including a content-readiness service (Node.js/TypeScript, gRPC, PostgreSQL, Kafka) that scores every asset and product against readiness checks",
+      "Load tested its Kafka consumers and bulk-recompute pipeline in CI to find throughput limits (~33 msg/s, bound by a 65 ms upstream call), and added New Relic alerts tuned against 30 days of real data",
+      "Delivered readiness filtering across 7 repos, from the service's projection outbox through the Java search and GraphQL layers to the React screens",
+      "Launched a gRPC tenant service in 5 regions with Terraform and blue/green ECS deploys",
+      "Led delivery of a masonry gallery view and the migration to TanStack Router, which unblocked scroll restoration, a long-requested customer feature",
+      "Refined the team's spec-driven AI workflow and presented it to the engineering department",
+      "Cut CI/CD time ~25% by removing flaky Cypress tests",
     ],
   },
   {
@@ -43,6 +46,7 @@ const jobs = [
     end: { iso: "2025-01", label: "Jan 2025" },
     bullets: [
       "Hardened container security across ~115 services (Docker/Kubernetes/Helm) for internal compliance",
+      "Produced a container security roadmap and POC that shaped the platform's longer-term security direction",
       "Built a full-stack internal tool that shows Git repository metrics, so teams could track codebase health",
       "Automated Helm chart generation, cutting test turnaround from ~2 days to ~3 hours",
     ],
@@ -56,15 +60,15 @@ export default function Home() {
         <h1 className={`${serifHeading} mb-2 text-4xl leading-[1.1] tracking-[-0.01em] sm:text-[2.75rem]`}>
           Ethan Caffrey
         </h1>
-        <p className="mb-8 text-[0.9375rem] text-[#78716c]">Software Engineer II at Canto. Based in Ireland.</p>
+        <p className="mb-8 text-[0.9375rem] text-[#78716c]">Full-stack engineer at Canto. Based in Limerick, Ireland.</p>
         <div className="space-y-4 leading-[1.7]">
           <p>
-            Full-stack engineer with 3+ years of experience, focused on backend and platform work. At Canto I build
-            Node.js/TypeScript gRPC services on AWS and work on the React frontend. At Ericsson I hardened
-            Kubernetes/Helm deployments across ~115 services.
+            I work on Canto&apos;s digital asset management platform. I used to lean frontend, and these days I lean
+            more backend.
           </p>
-          <p>I care most about API and data design, reliability, and spec-driven development with AI coding tools.</p>
-          <p>Currently building a SaaS with spec-driven AI workflows.</p>
+          <p>I care most about performance and optimisation, especially in Postgres databases.</p>
+          <p>Stack: TypeScript, React, Node.js, Java, Spring Boot, Postgres, Kafka, AWS, Terraform.</p>
+          <p>Feel free to reach out about backend or full-stack work.</p>
         </div>
         <nav aria-label="Contact">
           <ul className="mt-7 mb-[4.5rem] flex flex-wrap gap-x-6 gap-y-2 text-sm">
@@ -112,7 +116,7 @@ export default function Home() {
           </h2>
           {projects.projects.map((p) => (
             <article key={p.title} className={row}>
-              <div aria-hidden="true" className="hidden sm:block" />
+              {p.status ? <p className={when}>{p.status}</p> : <div aria-hidden="true" className="hidden sm:block" />}
               <div>
                 <h3 className={rowHeading}>
                   <a className={link} href={p.link} {...external}>

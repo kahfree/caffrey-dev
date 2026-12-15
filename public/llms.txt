@@ -1,27 +1,34 @@
 # Ethan Caffrey
 
-> Full-stack software engineer with 3+ years of experience, focused on backend and platform work. Software Engineer II at Canto. Based in Ireland.
+> Full-stack engineer at Canto, based in Limerick, Ireland. Works on Canto's digital asset management platform and leans backend.
 
-At Canto, Ethan builds Node.js/TypeScript gRPC services on AWS and works on the React frontend. At Ericsson, Ethan hardened Kubernetes/Helm deployments across ~115 services. Ethan's main interests are API and data design, reliability, and spec-driven development with AI coding tools. Current side project: a SaaS built with spec-driven AI workflows.
+Ethan used to lean frontend and now leans more backend. Ethan's main interests are performance and optimisation, especially in Postgres databases. Ethan is open to backend or full-stack work.
+
+Stack: TypeScript, React, Node.js, Java, Spring Boot, Postgres, Kafka, AWS, Terraform.
 
 ## Experience
 
 ### Canto, Software Engineer II (Feb 2025 to present)
 
-- Built core parts of a service that scores assets and products for the new Canto Asset Library (Node.js/TypeScript, gRPC, PostgreSQL, Kafka), then added filtering by score across 7 repos
-- Launched a new gRPC tenant service in 5 regions, with Terraform infrastructure and blue/green ECS deploys
-- Co-developed asset collection, which 75%+ of customers use daily, and led the move to TanStack Router
-- Cut CI/CD time ~25% by auditing the e2e suite and removing flaky Cypress tests
+- Built three services from scratch and took them to production, including a content-readiness service (Node.js/TypeScript, gRPC, PostgreSQL, Kafka) that scores every asset and product against readiness checks
+- Load tested its Kafka consumers and bulk-recompute pipeline in CI to find throughput limits (~33 msg/s, bound by a 65 ms upstream call), and added New Relic alerts tuned against 30 days of real data
+- Delivered readiness filtering across 7 repos, from the service's projection outbox through the Java search and GraphQL layers to the React screens
+- Launched a gRPC tenant service in 5 regions with Terraform and blue/green ECS deploys
+- Led delivery of a masonry gallery view and the migration to TanStack Router, which unblocked scroll restoration, a long-requested customer feature
+- Refined the team's spec-driven AI workflow and presented it to the engineering department
+- Cut CI/CD time ~25% by removing flaky Cypress tests
 
 ### Ericsson, Software Engineer (Jul 2023 to Jan 2025)
 
 - Hardened container security across ~115 services (Docker/Kubernetes/Helm) for internal compliance
+- Produced a container security roadmap and POC that shaped the platform's longer-term security direction
 - Built a full-stack internal tool that shows Git repository metrics, so teams could track codebase health
 - Automated Helm chart generation, cutting test turnaround from ~2 days to ~3 hours
 
 ## Projects
 
-- [Liked Song Memories](https://github.com/kahfree/liked-song-memories): On-this-day memories for Spotify liked songs, with album art rendered in a terminal UI. C, Spotify API, OAuth2.0, TUI.
+- [Media Server File Formatter](https://github.com/kahfree/media-server-file-formatter) (in progress): A CLI tool that formats files for home media servers such as Plex and Jellyfin. C.
+- [Liked Song Memories](https://github.com/kahfree/liked-song-memories): On-this-day memories for Spotify liked songs, with album art rendered in a terminal UI. Built without AI assistance. C, Spotify API, OAuth2.0, TUI.
 - [Planning Poker](https://github.com/bober-mateusz/Planning-Poker): A lightweight point estimation tool for agile workflows with multiple rooms, link sharing, and realtime user updates. React, WebSockets, Spring Boot, MUI.
 
 ## Links

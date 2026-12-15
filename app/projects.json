@@ -1,8 +1,19 @@
 {
     "projects": [
     {
+      "title": "Media Server File Formatter",
+      "status": "In progress",
+      "description": "A CLI tool that formats files for home media servers such as Plex and Jellyfin.",
+      "link": "https://github.com/kahfree/media-server-file-formatter",
+      "tags": [
+        "C",
+        "CLI"
+      ]
+    },
+    {
       "title": "Liked Song Memories",
-      "description": "On-this-day memories for Spotify liked songs. Shows tracks you favorited on today's date across past years, with album art rendered in a terminal UI.",
+      "status": "",
+      "description": "On-this-day memories for Spotify liked songs. Shows tracks you favorited on today's date across past years, with album art rendered in a terminal UI. Built without AI assistance.",
       "link": "https://github.com/kahfree/liked-song-memories",
       "tags": [
         "C",
@@ -13,6 +24,7 @@
     },
     {
       "title": "Planning Poker",
+      "status": "",
       "description": "A lightweight point estimation tool for agile workflows. Supports multiple rooms, link sharing, and realtime user updates.",
       "link": "https://github.com/bober-mateusz/Planning-Poker",
       "tags": [

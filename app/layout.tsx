@@ -3,14 +3,14 @@ import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const description =
-  "Ethan Caffrey, full-stack software engineer at Canto focused on backend and platform work: Node.js/TypeScript, gRPC, AWS, Kubernetes.";
+  "Ethan Caffrey, full-stack engineer at Canto in Limerick, Ireland. Backend and performance work with TypeScript, Node.js, Java, Postgres, Kafka, and AWS.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://caffrey.dev"),
-  title: "Ethan Caffrey | Software Engineer",
+  title: "Ethan Caffrey | Full-stack Engineer",
   description,
   openGraph: {
-    title: "Ethan Caffrey | Software Engineer",
+    title: "Ethan Caffrey | Full-stack Engineer",
     description,
     url: "https://caffrey.dev",
     type: "website",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ethan Caffrey | Software Engineer",
+    title: "Ethan Caffrey | Full-stack Engineer",
     description,
   },
   alternates: {
@@ -33,10 +33,10 @@ const jsonLd = {
   url: "https://caffrey.dev",
   email: "ethancaff@gmail.com",
   sameAs: ["https://github.com/kahfree", "https://linkedin.com/in/ethan-caffrey-0b2976136"],
-  jobTitle: "Software Engineer II",
+  jobTitle: "Full-stack Software Engineer",
   worksFor: { "@type": "Organization", name: "Canto" },
-  address: { "@type": "PostalAddress", addressCountry: "IE" },
-  knowsAbout: ["Node.js", "TypeScript", "gRPC", "AWS", "PostgreSQL", "Kafka", "Kubernetes", "Helm", "Terraform", "React"],
+  address: { "@type": "PostalAddress", addressLocality: "Limerick", addressCountry: "IE" },
+  knowsAbout: ["TypeScript", "React", "Node.js", "Java", "Spring Boot", "PostgreSQL", "Kafka", "AWS", "Terraform"],
 };
 
 export default function RootLayout({
