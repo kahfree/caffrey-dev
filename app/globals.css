@@ -1,96 +1,19 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-/* Catppuccin Mocha accents — https://catppuccin.com/palette (Mocha flavor).
-   Base/mantle are darkened past Mocha's actual values (#1e1e2e/#181825) by request.
-   Text grays use Tailwind zinc instead of Catppuccin's tinted subtext colors,
-   matching the shades used on the /redesign exploration page. */
-:root {
-  --ctp-base: #121019;
-  --ctp-mantle: #0c0a12;
-  --ctp-surface0: #313244;
-  --ctp-text: #ffffff;
-  --ctp-subtext1: #d4d4d8;
-  --ctp-subtext0: #a1a1aa;
-  --ctp-overlay0: #52525b;
-  --ctp-blue: #89b4fa;
-  --ctp-mauve: #cba6f7;
-  --ctp-green: #a6e3a1;
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
-html {
-  scroll-behavior: smooth;
-}
-
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: #fbfaf7;
+  color: #44403c;
+  -webkit-font-smoothing: antialiased;
 }
 
-@layer components {
-  .card-dark {
-    @apply relative bg-zinc-900/80 border border-zinc-800/60 rounded-2xl overflow-hidden backdrop-blur-sm hover:border-zinc-700/60 transition-colors;
+a:focus-visible {
+  outline: 2px solid #1c1917;
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
   }
-  .input-search {
-    @apply w-full bg-zinc-900/90 border border-zinc-700/50 rounded-2xl pl-11 pr-12 py-4 text-zinc-100 placeholder-zinc-600 focus:outline-none focus:border-emerald-500/50 focus:ring-2 focus:ring-emerald-500/10 transition-all backdrop-blur-sm;
-  }
 }
-
-/* CRT power-off/on effect for the theme switcher — collapses the outgoing
-   theme to a thin flickering line, then expands the incoming theme back out. */
-@keyframes crt-off {
-  0% { transform: scaleY(1) scaleX(1); filter: brightness(1); opacity: 1; }
-  70% { transform: scaleY(0.02) scaleX(1); filter: brightness(1.3); opacity: 1; }
-  100% { transform: scaleY(0.001) scaleX(0.4); filter: brightness(1.4); opacity: 0; }
-}
-
-@keyframes crt-on {
-  0% { transform: scaleY(0.001) scaleX(0.4); filter: brightness(1.4); opacity: 0; }
-  30% { transform: scaleY(0.02) scaleX(1); filter: brightness(1.3); opacity: 1; }
-  100% { transform: scaleY(1) scaleX(1); filter: brightness(1); opacity: 1; }
-}
-
-.crt-off {
-  animation: crt-off 260ms cubic-bezier(0.4, 0, 1, 1) forwards;
-  transform-origin: center center;
-}
-
-.crt-on {
-  animation: crt-on 260ms cubic-bezier(0, 0, 0.2, 1) forwards;
-  transform-origin: center center;
-}
-
-.theme-switcher-btn {
-  cursor: pointer;
-  transition: transform 150ms ease, filter 150ms ease;
-}
-
-.theme-switcher-btn:hover {
-  transform: scale(1.06);
-  filter: brightness(1.15);
-}
-
-.theme-switcher-btn:active {
-  transform: scale(0.96);
-  filter: brightness(0.95);
-}
-

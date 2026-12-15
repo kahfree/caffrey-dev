@@ -6,19 +6,16 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint",
-    "test:visual": "playwright test",
-    "test:visual:update": "playwright test --update-snapshots"
+    "lint": "eslint"
   },
   "dependencies": {
-    "98.css": "^0.1.21",
+    "@vercel/analytics": "^2.0.1",
     "next": "16.0.7",
     "react": "19.2.1",
     "react-dom": "19.2.0",
     "react-icons": "^5.5.0"
   },
   "devDependencies": {
-    "@playwright/test": "^1.59.1",
     "@tailwindcss/postcss": "^4",
     "@types/node": "^20",
     "@types/react": "^19",
